@@ -170,6 +170,7 @@ footer a{color:var(--muted)}
 .colcards .card p{font-weight:700;font-size:16px;line-height:1.6}
 .colmore{text-align:right;margin:16px 0 0;font-size:15px}
 .colmore a{color:var(--deep)}
+.doc p.src{margin-top:28px;color:var(--muted);font-size:13px;line-height:1.6}
 .colask{margin:44px 0 0;background:#fff;border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:var(--r);padding:26px 26px 24px;box-shadow:var(--shadow);text-align:center}
 .colask p{margin:0 0 8px;font-size:15.5px;color:var(--ink)}
 .colask .btn{margin-top:10px}
@@ -251,7 +252,10 @@ section{scroll-margin-top:64px}
 .ab-more a{color:var(--deep)}
 .ab-more{text-wrap:balance}
 .ab-more{max-width:860px}
+.doc article p,.doc article li{text-align:justify}
+@media (max-width:760px){.doc article p,.doc article li{word-break:normal;overflow-wrap:break-word}}
 
+.doc p.src,.doc .src{margin-top:34px;padding-top:14px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted)}
 .gnav .links a+a{position:relative}
 .gnav .links a+a::before{content:"";position:absolute;left:-1px;top:50%;height:12px;margin-top:-6px;border-left:1px dashed #a9bfdc}
 .who .lead{margin:0;padding:18px 0 10px;border-top:1px solid var(--rule);font-size:clamp(17px,2vw,19px);font-weight:700;color:var(--deep);line-height:1.65}
@@ -284,4 +288,3 @@ section.first{padding-bottom:0}
 .notice{background:var(--card);border-left:3px solid var(--accent);border-radius:var(--r);padding:18px 22px;font-size:15.5px}
 .notice b{color:var(--deep)}
 @media (min-width:761px){.steps.n4{grid-template-columns:repeat(4,1fr)}}
-.doc .src{margin-top:34px;padding-top:14px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted)}
