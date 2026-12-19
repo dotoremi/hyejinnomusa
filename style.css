@@ -252,7 +252,6 @@ section{scroll-margin-top:64px}
 .ab-more a{color:var(--deep)}
 .ab-more{text-wrap:balance}
 .ab-more{max-width:860px}
-@media (max-width:760px){.doc article p,.doc article li{word-break:normal;overflow-wrap:break-word}}
 
 .doc p.src,.doc .src{margin-top:34px;padding-top:14px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted)}
 .gnav .links a+a{position:relative}
