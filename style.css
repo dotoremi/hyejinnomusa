@@ -253,6 +253,10 @@ section{scroll-margin-top:64px}
 .ab-more{text-wrap:balance}
 .ab-more{max-width:860px}
 
+/* 서비스 안내서 PDF */
+.dl{margin-top:22px;text-align:center}
+.done-card .btn{margin:6px 4px 0}
+
 .doc p.src,.doc .src{margin-top:34px;padding-top:14px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--muted)}
 .gnav .links a+a{position:relative}
 .gnav .links a+a::before{content:"";position:absolute;left:-1px;top:50%;height:12px;margin-top:-6px;border-left:1px dashed #a9bfdc}
